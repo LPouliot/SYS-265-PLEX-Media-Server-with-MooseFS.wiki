@@ -25,3 +25,6 @@ Problems we ran into during the course of this project. We originally wanted to 
 
 ## [[Pros and Cons]]
 Post-project reflections and conclusion.
+
+## [[Reflection]]
+My own personal reflection on the project and partners 
